@@ -1,52 +1,43 @@
+
 <!DOCTYPE html>
 <html lang="hi" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Custom Website Studio — PKR Website Builder</title>
-  <style>
-    :root {
-      --bg: #0b1020;
-      --card: #131b33;
-      --input-bg: #0d1428;
-      --text: #f3f6ff;
-      --muted: #a6b2d1;
-      --accent: #25d366;
-      --accent2: #4f7cff;
-      --border: rgba(255, 255, 255, 0.12);
-      --th-bg: rgba(79, 124, 255, 0.16);
-      --badge-bg: rgba(79, 124, 255, 0.16);
-      --badge-text: #a9c0ff;
-    }
-
-    html[data-theme="light"] {
-      --bg: #f5f7fc;
-      --card: #ffffff;
-      --input-bg: #f0f3fa;
-      --text: #111827;
-      --muted: #4b5563;
-      --accent: #16a34a;
-      --accent2: #2563eb;
-      --border: rgba(17, 24, 39, 0.14);
-      --th-bg: rgba(37, 99, 235, 0.1);
-      --badge-bg: rgba(37, 99, 235, 0.12);
-      --badge-text: #1d4ed8;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans Oriya", sans-serif;
-      line-height: 1.6;
-      transition: background 0.2s ease, color 0.2s ease;
-    }
-
-    .container { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PKR Website Studio</title>
+    <style>
+        :root {
+            --bg: #f5f7fc;
+            --card: #ffffff;
+            --text: #111827;
+            --accent: #16a34a;
+            --primary: #2563eb;
+        }
+        body {
+            font-family: system-ui, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        header, section {
+            background: var(--card);
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>PKR Website Studio</h1>
+        <p>आपकी प्रोफेशनल वेबसाइट बनाने का सही साथी।</p>
+    </header>
+    <section>
+        <h2>हमारी सेवाएँ</h2>
+        <p>बिज़नेस वेबसाइट, पोर्टफोलियो और कस्टम वेब डेवलपमेंट।</p>
+    </section>
+</body>
+</html>
