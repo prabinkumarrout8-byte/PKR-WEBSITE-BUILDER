@@ -1,150 +1,135 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WebCraft Studio | Custom Website Builder</title>
-  <style>
-    :root {
-      --bg: #0b1020;
-      --card: #121a33;
-      --card-2: #182344;
-      --text: #eef2ff;
-      --muted: #9fb0d6;
-      --accent: #4f8cff;
-      --accent-2: #22c55e;
-      --border: rgba(255, 255, 255, 0.12);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Oriya", "Noto Sans Devanagari", sans-serif;
-    }
-
-    body {
-      background: radial-gradient(circle at top right, #1b2d5e, var(--bg) 55%);
-      color: var(--text);
-      min-height: 100vh;
-      padding: 24px 16px 60px;
-    }
-
-    .container {
-      max-width: 1040px;
-      margin: 0 auto;
-    }
-
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 28px;
-      padding: 18px 22px;
-      background: rgba(18, 26, 51, 0.85);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      backdrop-filter: blur(8px);
-    }
-
-    .brand h1 {
-      font-size: 1.4rem;
-      letter-spacing: 0.3px;
-    }
-
-    .brand p {
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin-top: 4px;
-    }
-
-    .lang-switch {
-      display: flex;
-      gap: 8px;
-      background: var(--bg);
-      padding: 5px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-    }
-
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      padding: 8px 14px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.9rem;
-      transition: 0.2s;
-    }
-
-    .lang-btn.active {
-      background: var(--accent);
-      color: #fff;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: 1.35fr 0.85fr;
-      gap: 22px;
-      align-items: start;
-    }
-
-    @media (max-width: 860px) {
-      .grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 22px;
-      margin-bottom: 18px;
-    }
-
-    .card h2 {
-      font-size: 1.1rem;
-      margin-bottom: 14px;
-      color: #fff;
-    }
-
-    .options-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-      gap: 12px;
-    }
-
-    .option-tile {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      padding: 14px;
-      border-radius: 12px;
-      background: var(--card-2);
-      border: 1.5px solid transparent;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-
-    .option-tile:hover {
-      border-color: rgba(79, 140, 255, 0.5);
-    }
-
-    .option-tile.selected {
-      border-color: var(--accent);
-      background: rgba(79, 140, 255, 0.16);
-    }
-
-    .option-tile input {
-      display: none;
-    }
-
-    .option-title {
-      font-weight: 600;
-      font-size: 0.98rem;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WebCraft Studio | Custom Website Builder</title>
+<meta name="claude:search" content="A website request builder in Hindi, English and Odia. Pick a website type, features, style and payment mode, see an estimated price, then send it on WhatsApp or copy it. Online payment can show a UPI QR code. Dark blue layout.">
+<style>
+:root{--bg:#0b1020;--card:#121a33;--card-2:#182344;--text:#eef2ff;--muted:#9fb0d6;--accent:#4f8cff;--accent-2:#22c55e;--border:rgba(255,255,255,.12);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Oriya","Noto Sans Devanagari",sans-serif}
+body{background:radial-gradient(circle at top right,#1b2d5e,var(--bg) 55%);background-color:var(--bg);color:var(--text);min-height:100vh;padding:24px 16px 60px}
+.container{max-width:1040px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px;padding:18px 22px;background:rgba(18,26,51,.85);border:1px solid var(--border);border-radius:16px}
+h1{font-size:1.4rem}
+header p{color:var(--muted);font-size:.9rem;margin-top:4px}
+.lang-switch{display:flex;gap:6px;background:var(--bg);padding:5px;border-radius:12px;border:1px solid var(--border)}
+button{border:0;cursor:pointer;font-weight:600;font-size:.92rem;color:#fff}
+.lang-btn{background:none;color:var(--muted);padding:8px 14px;border-radius:8px}
+.lang-btn.active{background:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:1.35fr .85fr;gap:22px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px;margin-bottom:18px}
+h2{font-size:1.1rem;margin-bottom:14px}
+.options-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.option-tile{display:flex;gap:10px;align-items:center;padding:14px;border-radius:12px;background:var(--card-2);border:1.5px solid transparent;cursor:pointer;font-weight:600;font-size:.98rem}
+.option-tile:has(:checked){border-color:var(--accent);background:rgba(79,140,255,.16)}
+.option-tile input{accent-color:var(--accent);width:18px;height:18px;flex:none}
+label.field{display:block;color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.field input,.field textarea,#out{width:100%;margin-top:5px;padding:11px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:1rem}
+#out{min-height:230px;font-size:.92rem;line-height:1.6;resize:vertical}
+.copy{width:100%;margin-top:12px;padding:13px;border-radius:10px;background:var(--accent-2);color:#05240f}
+#msg{color:var(--muted);font-size:.9rem;margin-top:8px;min-height:1.2em}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div><h1>PKR Website Build</h1><p data-t="tag"></p></div>
+  <div class="lang-switch">
+    <button class="lang-btn" data-l="hi">हिंदी</button>
+    <button class="lang-btn" data-l="en">English</button>
+    <button class="lang-btn" data-l="or">ଓଡ଼ିଆ</button>
+  </div>
+</header>
+<div class="grid">
+  <form id="form">
+    <div class="card"><h2 data-t="type"></h2><div class="options-grid" id="types"></div></div>
+    <div class="card"><h2 data-t="feat"></h2><div class="options-grid" id="feats"></div></div>
+    <div class="card"><h2 data-t="style"></h2><div class="options-grid" id="styles"></div></div>
+    <div class="card"><h2 data-t="pay"></h2><div class="options-grid" id="pays"></div></div>
+    <div class="card"><h2 data-t="info"></h2>
+      <label class="field"><span data-t="name"></span><input id="name"></label>
+      <label class="field"><span data-t="phone"></span><input id="phone" type="tel"></label>
+      <label class="field"><span data-t="note"></span><textarea id="note" rows="3"></textarea></label>
+    </div>
+  </form>
+  <aside class="card"><h2 data-t="sum"></h2>
+    <textarea id="out" readonly></textarea>
+    <div id="qrbox" hidden style="text-align:center;margin-top:12px"><div id="qr" style="display:inline-block;background:#fff;padding:12px;border-radius:10px"></div><p id="qrtext" style="margin-top:6px"></p></div>
+    <button class="copy" id="copy" data-t="copy"></button>
+    <a id="wa" target="_blank" rel="noopener" style="display:block;margin-top:10px;padding:13px;border-radius:10px;background:#25d366;color:#05240f;text-align:center;font-weight:600;text-decoration:none">WhatsApp पर भेजें</a>
+    <p id="msg" role="status"></p>
+  </aside>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const L={
+hi:{tag:"अपनी पसंद की वेबसाइट चुनें",type:"वेबसाइट का प्रकार",feat:"सुविधाएँ",style:"डिज़ाइन स्टाइल",info:"आपकी जानकारी",name:"नाम / बिज़नेस का नाम",phone:"फ़ोन नंबर",note:"और कुछ बताना चाहें",sum:"आपकी रिक्वेस्ट",copy:"रिक्वेस्ट कॉपी करें",done:"कॉपी हो गया। अब इसे अपने वेब डेवलपर को भेजें।",fail:"ऊपर का टेक्स्ट चुना गया है, उसे खुद कॉपी करें।",none:"नहीं चुना",
+types:["बिज़नेस","ऑनलाइन दुकान","पोर्टफ़ोलियो","स्कूल / संस्था"],feats:["WhatsApp बटन","फ़ोटो गैलरी","संपर्क फ़ॉर्म","ऑनलाइन पेमेंट","बुकिंग","कई भाषाएँ"],styles:["सादा","रंगीन","प्रोफ़ेशनल"]},
+en:{tag:"Choose the website you want",type:"Website type",feat:"Features",style:"Design style",info:"Your details",name:"Name / business name",phone:"Phone number",note:"Anything else",sum:"Your request",copy:"Copy request",done:"Copied. Now send it to your web developer.",fail:"The text is selected. Copy it manually.",none:"Not chosen",
+types:["Business","Online shop","Portfolio","School / organisation"],feats:["WhatsApp button","Photo gallery","Contact form","Online payment","Booking","Multiple languages"],styles:["Simple","Colourful","Professional"]},
+or:{tag:"ନିଜ ପସନ୍ଦର ୱେବସାଇଟ୍ ବାଛନ୍ତୁ",type:"ୱେବସାଇଟ୍ ପ୍ରକାର",feat:"ସୁବିଧା",style:"ଡିଜାଇନ୍ ଶୈଳୀ",info:"ଆପଣଙ୍କ ତଥ୍ୟ",name:"ନାମ / ବ୍ୟବସାୟର ନାମ",phone:"ଫୋନ୍ ନମ୍ବର",note:"ଅନ୍ୟ କିଛି କଥା",sum:"ଆପଣଙ୍କ ଅନୁରୋଧ",copy:"ଅନୁରୋଧ କପି କରନ୍ତୁ",done:"କପି ହେଲା। ଏବେ ଆପଣଙ୍କ ୱେବ୍ ଡେଭଲପରଙ୍କୁ ପଠାନ୍ତୁ।",fail:"ଲେଖା ବଛା ହୋଇଛି, ନିଜେ କପି କରନ୍ତୁ।",none:"ବଛା ହୋଇନାହିଁ",
+types:["ବ୍ୟବସାୟ","ଅନଲାଇନ୍ ଦୋକାନ","ପୋର୍ଟଫୋଲିଓ","ସ୍କୁଲ / ସଂସ୍ଥା"],feats:["WhatsApp ବଟନ୍","ଫଟୋ ଗ୍ୟାଲେରୀ","ଯୋଗାଯୋଗ ଫର୍ମ","ଅନଲାଇନ୍ ପେମେଣ୍ଟ","ବୁକିଂ","ଏକାଧିକ ଭାଷା"],styles:["ସରଳ","ରଙ୍ଗୀନ","ପ୍ରଫେସନାଲ୍"]}};
+Object.assign(L.hi,{pay:"पेमेंट का तरीका",pays:["ऑनलाइन","ऑफ़लाइन"],price:"अनुमानित कीमत",noqr:"UPI ID अभी सेट नहीं है।",scan:"स्कैन करके भुगतान करें"});
+Object.assign(L.en,{pay:"Payment method",pays:["Online","Offline"],price:"Estimated price",noqr:"The UPI ID is not set yet.",scan:"Scan to pay"});
+Object.assign(L.or,{pay:"ପେମେଣ୍ଟ ପ୍ରକାର",pays:["ଅନଲାଇନ୍","ଅଫଲାଇନ୍"],price:"ଆନୁମାନିକ ମୂଲ୍ୟ",noqr:"UPI ID ଏପର୍ଯ୍ୟନ୍ତ ସେଟ୍ ହୋଇନାହିଁ।",scan:"ସ୍କାନ୍ କରି ପେମେଣ୍ଟ କରନ୍ତୁ"});
+// sample prices in rupees, same order as the options
+const PRICE={types:[1500,2500,500,2000,1800,2200],feats:[100,200,200,800,600,400,200,400],styles:[0,300,500]};
+L.hi.types.push("रेस्टोरेंट","कोचिंग सेंटर");L.hi.feats.push("Google Map","वीडियो गैलरी");
+L.en.types.push("Restaurant","Coaching centre");L.en.feats.push("Google Map","Video gallery");
+L.or.types.push("ରେଷ୍ଟୁରାଣ୍ଟ","କୋଚିଂ ସେଣ୍ଟର");L.or.feats.push("Google Map","ଭିଡିଓ ଗ୍ୟାଲେରୀ");
+const UPI="9938943853@fam";
+const $=id=>document.getElementById(id);
+const groups=[["types","radio","type"],["feats","checkbox","feat"],["styles","radio","style"],["pays","radio","pay"]];
+let lang="hi";
+const WA="919938943853";
+groups.forEach(([id,kind])=>L.hi[id].forEach((_,i)=>{
+  $(id).insertAdjacentHTML("beforeend",`<label class="option-tile"><input type="${kind}" name="${id}" value="${i}"><span></span></label>`);
+}));
+function summary(){
+  const t=L[lang];
+  const lines=groups.map(([id,,key])=>{
+    const picked=[...document.querySelectorAll(`[name=${id}]:checked`)].map(x=>t[id][x.value]);
+    return `${t[key]}: ${picked.join(", ")||t.none}`;
+  });
+  ["name","phone","note"].forEach(k=>{if($(k).value.trim())lines.push(`${t[k]}: ${$(k).value.trim()}`)});
+  let total=0;
+  Object.keys(PRICE).forEach(id=>document.querySelectorAll(`[name=${id}]:checked`).forEach(x=>total+=PRICE[id][x.value]));
+  if(total)total=Math.min(5000,Math.max(500,total));
+  if(total)lines.push(`${t.price}: ₹${total}`);
+  $("out").value=lines.join("\n");
+  const online=document.querySelector('[name=pays][value="0"]').checked&&total>0;
+  $("qrbox").hidden=!online;
+  $("qr").innerHTML="";
+  $("qr").hidden=!(online&&UPI&&window.QRCode);
+  if(online&&UPI&&window.QRCode)new QRCode($("qr"),{text:`upi://pay?pa=${encodeURIComponent(UPI)}&pn=PKR%20Website%20Build&am=${total}&cu=INR`,width:180,height:180});
+  $("qrtext").textContent=UPI?`${t.scan}: ₹${total}`:t.noqr;
+  $("msg").textContent="";
+  $("wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent("PKR Website Build\n"+$("out").value);
+}
+function setLang(l){
+  lang=l;document.documentElement.lang=l;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=L[l][e.dataset.t]);
+  groups.forEach(([id])=>$(id).querySelectorAll("span").forEach((s,i)=>s.textContent=L[l][id][i]));
+  document.querySelectorAll(".lang-btn").forEach(b=>b.classList.toggle("active",b.dataset.l===l));
+  $("wa").textContent={hi:"WhatsApp पर भेजें",en:"Send on WhatsApp",or:"WhatsApp ରେ ପଠାନ୍ତୁ"}[l];
+  summary();
+}
+document.querySelectorAll(".lang-btn").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+$("form").addEventListener("input",summary);
+$("form").onsubmit=e=>e.preventDefault();
+$("copy").onclick=async()=>{
+  try{await navigator.clipboard.writeText($("out").value);$("msg").textContent=L[lang].done}
+  catch(e){$("out").select();$("msg").textContent=L[lang].fail}
+};
+$("wa").onclick=e=>{
+  const empty=["name","phone"].find(k=>!$(k).value.trim());
+  if(empty){e.preventDefault();$(empty).focus();$("msg").textContent={hi:"पहले नाम और फ़ोन नंबर भरें।",en:"Enter your name and phone number first.",or:"ପ୍ରଥମେ ନାମ ଓ ଫୋନ୍ ନମ୍ବର ଲେଖନ୍ତୁ।"}[lang]}
+};
+setLang("hi");
+</script>
+</body>
+</html>
 
