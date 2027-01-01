@@ -1,43 +1,150 @@
-
 <!DOCTYPE html>
-<html lang="hi" data-theme="light">
+<html lang="hi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PKR Website Studio</title>
-    <style>
-        :root {
-            --bg: #f5f7fc;
-            --card: #ffffff;
-            --text: #111827;
-            --accent: #16a34a;
-            --primary: #2563eb;
-        }
-        body {
-            font-family: system-ui, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            margin: 0;
-            padding: 20px;
-            line-height: 1.6;
-        }
-        header, section {
-            background: var(--card);
-            border-radius: 8px;
-            padding: 24px;
-            margin-bottom: 20px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>PKR Website Studio</h1>
-        <p>आपकी प्रोफेशनल वेबसाइट बनाने का सही साथी।</p>
-    </header>
-    <section>
-        <h2>हमारी सेवाएँ</h2>
-        <p>बिज़नेस वेबसाइट, पोर्टफोलियो और कस्टम वेब डेवलपमेंट।</p>
-    </section>
-</body>
-</html>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebCraft Studio | Custom Website Builder</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #121a33;
+      --card-2: #182344;
+      --text: #eef2ff;
+      --muted: #9fb0d6;
+      --accent: #4f8cff;
+      --accent-2: #22c55e;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Oriya", "Noto Sans Devanagari", sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top right, #1b2d5e, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 24px 16px 60px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+      padding: 18px 22px;
+      background: rgba(18, 26, 51, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      backdrop-filter: blur(8px);
+    }
+
+    .brand h1 {
+      font-size: 1.4rem;
+      letter-spacing: 0.3px;
+    }
+
+    .brand p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      background: var(--bg);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    @media (max-width: 860px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+      color: #fff;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+    }
+
+    .option-tile {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 14px;
+      border-radius: 12px;
+      background: var(--card-2);
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .option-tile:hover {
+      border-color: rgba(79, 140, 255, 0.5);
+    }
+
+    .option-tile.selected {
+      border-color: var(--accent);
+      background: rgba(79, 140, 255, 0.16);
+    }
+
+    .option-tile input {
+      display: none;
+    }
+
+    .option-title {
+      font-weight: 600;
+      font-size: 0.98rem;
+
